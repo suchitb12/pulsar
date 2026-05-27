@@ -1,0 +1,31 @@
+# Compiled binaries from `go build`
+/producer
+/consumer
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test artifacts
+*.test
+*.out
+coverage.*
+
+# Go workspace
+go.work
+go.work.sum
+
+# Local CSV output from the demo
+events.csv
+*.csv.local
+
+# macOS
+.DS_Store
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+
+# Claude Code local state
+.claude/
